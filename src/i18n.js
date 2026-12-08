@@ -8,7 +8,7 @@ export const translations = {
       "Cumulative Business Solutions LLC was founded in January 2009 in accordance with the current legislation of the Republic of Uzbekistan.",
     "hero.sub":
       "In 2018, on the basis of the digital solutions development department, Cumulative Services LLC was established.",
-    "hero.link": "About the company <span>↘</span>",
+    "hero.link": "About the company <span>>>></span>",
     "intro.h2": "The company in brief",
     "intro.lead":
       "Cumulative Services LLC provides a wide range of software development and integration services for business.",
@@ -98,7 +98,7 @@ export const translations = {
       "“Cumulative Business Solutions” MChJ 2009-yil yanvar oyida O‘zbekiston Respublikasining amaldagi qonunchiligiga muvofiq tashkil etilgan.",
     "hero.sub":
       "2018-yilda raqamli yechimlarni ishlab chiqish bo‘limi negizida “Cumulative Services” MChJ tashkil etildi.",
-    "hero.link": "Kompaniya haqida <span>↘</span>",
+    "hero.link": "Kompaniya haqida <span>>>></span>",
     "intro.h2": "Kompaniya haqida qisqacha",
     "intro.lead":
       "“Cumulative Services” MChJ biznes uchun dasturiy ta’minotni ishlab chiqish va integratsiya qilish bo‘yicha keng turdagi xizmatlarni ko‘rsatadi.",
